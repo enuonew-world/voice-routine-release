@@ -35,7 +35,7 @@
       meta.textContent = m.releaseDate + " · " + (m.sizeBytes / 1000000).toFixed(1) + " MB";
       meta.hidden = false;
       download.href = m.downloadUrl;
-      download.textContent = "Android APK 다운로드 · v" + m.versionName;
+      download.textContent = "APK 다운로드 · v" + m.versionName + " ↓";
       download.hidden = false;
       byId("release-help").textContent = "Android 기기에서 설치하세요. 기존 앱은 삭제할 필요가 없습니다.";
       for (const note of m.releaseNotes) {
@@ -47,7 +47,10 @@
       byId("release-details").hidden = false;
     })
     .catch(() => {
-      status.textContent = "공개 설치 파일 준비 중 또는 확인 실패";
+      status.textContent = "다운로드 정보 확인 불가";
+      byId("release-help").textContent = "잠시 후 다시 접속하거나 전체 배포 이력에서 APK를 확인하세요.";
+      byId("release-meta").hidden = true;
+      byId("release-details").hidden = true;
       download.hidden = true;
       download.removeAttribute("href");
     })
