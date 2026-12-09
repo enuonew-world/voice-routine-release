@@ -3,7 +3,7 @@
   const byId = (id) => document.getElementById(id);
   const status = byId("release-status");
   const download = byId("apk-download");
-  const prefix = "https://github.com/voice-routine/voice-routine-release/releases/download/";
+  const prefix = "https://github.com/enuonew-world/voice-routine-release/releases/download/";
   function validate(m) {
     if (!m || m.schemaVersion !== 1 || m.packageName !== "app.voiceroutine" ||
         typeof m.versionName !== "string" || !/^[0-9]{1,6}\.[0-9]{1,6}\.[0-9]{1,6}$/.test(m.versionName) ||
