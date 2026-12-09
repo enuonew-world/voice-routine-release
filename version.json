@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "packageName": "app.voiceroutine",
+  "versionName": "0.6.25",
+  "versionCode": 38,
+  "releaseDate": "2026-12-09",
+  "downloadUrl": "https://github.com/enuonew-world/voice-routine-release/releases/download/v0.6.25/VoiceRoutine-v0.6.25.apk",
+  "sizeBytes": 1421078,
+  "sha256": "9978bcbd0bb1a048c38654bf14af74c58c2fd42e11ce550d3a46edbb8f70f274",
+  "releaseNotes": [
+    "개발 테스트 버전"
+  ]
+}
